@@ -1,0 +1,27 @@
+#include "protoDUNE_refactored_reco_35ms_sce_datadriven_stage2.fcl"
+#include "analysisConfig.fcl"
+
+process_name: SlicingAna
+
+services.TFileService: {
+  fileName: "slicing_ntuple.root"
+}
+
+physics: {
+  analyzers: {
+    slicing: @local::slicingAnalyzer
+  }
+
+  producers: {}
+
+  path0: [ slicing ]
+  end_paths: [ path0 ]
+}
+
+outputs: {}
+
+source: {
+  module_type: RootInput
+  fileNames: []
+}
+

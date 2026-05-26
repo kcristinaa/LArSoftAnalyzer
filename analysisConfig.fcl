@@ -1,0 +1,12 @@
+slicingAnalyzer: {
+  module_type: "SlicingNtuple"
+
+  SliceLabel:       "pandora"
+  PFParticleLabel:  "pandora"
+  TrackLabel:       "pandora2Track"
+  ShowerLabel:      "pandora2Shower"
+  SpacePointLabel:  "pandora"
+  MetadataLabel:    "pandora"
+
+  MinBeamCosmicScore: -0.225
+}
